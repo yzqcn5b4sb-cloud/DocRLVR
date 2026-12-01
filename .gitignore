@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.DS_Store
+
+# Generated training artifacts and user-provided corpora
+/data/
+/cache/
+/checkpoints/
+/outputs/
+*.parquet
+*.pt
+*.pth
+*.safetensors

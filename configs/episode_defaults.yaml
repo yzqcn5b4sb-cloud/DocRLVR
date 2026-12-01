@@ -1,0 +1,14 @@
+# Values directly specified by the paper are encoded in dataclass defaults.
+# This file documents the numeric choices that are NOT specified by the paper.
+# They are conservative engineering defaults and must be reported in a reproduction.
+page:
+  header_footer_fraction: 0.05  # paper says "small" top/footer regions; ratio unspecified
+crop:
+  max_crop_attempts: 100        # retry budget unspecified
+augmentation:
+  scale_range: [0.90, 1.10]      # unspecified in paper
+  rotation_degrees: 5.0         # unspecified in paper
+  blur_radius_range: [0.0, 0.7] # unspecified in paper
+  gaussian_noise_std_range: [0.0, 5.0] # unspecified in paper
+pdf:
+  render_dpi: 144               # PDF rasterization DPI unspecified in paper
